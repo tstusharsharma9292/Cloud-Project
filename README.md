@@ -24,6 +24,8 @@ Formula: `instances = max(1, ceil(requests_per_second / (instance_capacity * 0.7
 
 ## 3. Technical Architecture
 
+![CloudWise Architecture Diagram](architecture-diagram.png)
+
 ```
 Browser (Next.js App Router UI)
    │
