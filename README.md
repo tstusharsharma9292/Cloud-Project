@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise
-- **Student Name & Roll Number:** Tushar Sharma (`2300320100147`)
+- **Student Name & Roll Number:** Tushar Sharma (`2500320101250`)
 - **Problem Chosen:** Problem 2 · CloudWise
 - **Summary:** Cloud service-model, deployment-model, monthly cost comparison, and 24-hour elasticity simulator for startups.
 
@@ -83,7 +83,7 @@ npm run dev
 - **Startup Founder:** `startup@abes.ac.in` / `Startup@2026`
 
 ### API Endpoints
-- `GET /health` — Returns `{ "roll_no": "2300320100147", "problem": 2, "commit": "..." }`
+- `GET /health` — Returns `{ "roll_no": "2500320101250", "problem": 2, "commit": "..." }`
 - `POST /api/auth/login` — Authenticates demo/evaluator credentials and sets `httpOnly` session cookie
 - `POST /api/auth/logout` — Clears session cookie
 - `GET /api/auth/me` — Returns current authenticated user
